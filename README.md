@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/sudoRaul">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&height=70&lines=Full-Stack+Developer;Building+production+web+apps+with+Laravel+%26+Vue.js;Turning+ideas+into+clean%2C+shippable+software;Always+learning%2C+always+shipping" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&height=70&lines=Full-Stack+Developer;Production+web+apps+with+Laravel+%26+Vue.js;Turning+ideas+into+clean%2C+shippable+software;Always+learning%2C+always+shipping" alt="Typing SVG" />
   </a>
 </p>
 
