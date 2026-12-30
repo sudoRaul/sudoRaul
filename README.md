@@ -162,7 +162,6 @@ I'm a **Full-Stack Developer** and **Higher Technician in Web Application Develo
 
 <p align="center">
   <a href="https://github.com/sudoRaul?tab=followers"><img src="https://img.shields.io/github/followers/sudoRaul?style=for-the-badge&logo=github&label=Followers&color=22D3EE&labelColor=0d1117" alt="Followers" /></a>
-  <a href="https://github.com/sudoRaul/LibrOpinion/stargazers"><img src="https://img.shields.io/github/stars/sudoRaul/LibrOpinion?style=for-the-badge&logo=github&label=librOpinion%20stars&color=22D3EE&labelColor=0d1117" alt="librOpinion stars" /></a>
   <a href="https://github.com/sudoRaul/LibrOpinion/commits"><img src="https://img.shields.io/github/last-commit/sudoRaul/LibrOpinion?style=for-the-badge&logo=git&label=Last%20commit&color=22D3EE&labelColor=0d1117" alt="Last commit" /></a>
 </p>
 
@@ -185,7 +184,6 @@ I'm a **Full-Stack Developer** and **Higher Technician in Web Application Develo
 I'm always open to interesting projects, teams and conversations. Feel free to reach out 👇
 
 <p>
-  <a href="https://raulrf.netlify.app/"><img src="https://img.shields.io/badge/My%20Dashboard-1E3A8A?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Dashboard" /></a>
   <a href="https://www.linkedin.com/in/raulrodriguezfernandez/"><img src="https://img.shields.io/badge/LinkedIn-Ra%C3%BAl%20Rodr%C3%ADguez-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:rrodfer05@gmail.com"><img src="https://img.shields.io/badge/Gmail-rrodfer05-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
